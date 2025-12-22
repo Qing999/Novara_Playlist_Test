@@ -1,0 +1,168 @@
+#EXTM3U
+
+# --- LIVE TV: ÖSTERREICH & UNTERHALTUNG ---
+
+#EXTINF:-1 tvg-id="" tvg-name="### CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ ###" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/d/da/Animated-Flag-Austria.gif" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",### CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ ###
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174169
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: CANAL+ ACTION ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: CANAL+ ACTION ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174168
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: ORF 2 BURGENLAND ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: ORF 2 BURGENLAND ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174167
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: ORF 2 KÄRNTEN ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: ORF 2 KÄRNTEN ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174166
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: ORF 2 NIEDERÖSTERREICH ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: ORF 2 NIEDERÖSTERREICH ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174165
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: ORF 2 OBERÖSTERREICH ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: ORF 2 OBERÖSTERREICH ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174164
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: ORF 2 SALZBURG ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: ORF 2 SALZBURG ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174163
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: ORF 2 STEIERMARK ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: ORF 2 STEIERMARK ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174162
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: ORF 2 TIROL ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: ORF 2 TIROL ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174161
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: ORF 2 VORARLBERG ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: ORF 2 VORARLBERG ᴿᴬ Kalender
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174160
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: ORF 2 WIEN ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: ORF 2 WIEN ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174159
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: ORF EINS ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: ORF EINS ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174158
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: ORF III ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: ORF III ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174157
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: PHOENIX ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: PHOENIX ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174156
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: PROSIEBEN FUN ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: PROSIEBEN FUN ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174155
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: PROSIEBEN AUSTRIA ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: PROSIEBEN AUSTRIA ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174154
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: PROSIEBEN MAXX AUSTRIA ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: PROSIEBEN MAXX AUSTRIA ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174153
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: PULS 24 ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: PULS 24 ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174152
+
+#EXTINF:-1 tvg-id="" tvg-name="PLAY+: PULS 4 ᴿᴬᵂ" tvg-logo="http://icon-tmdb.me/stalker_portal/misc/logos/320/13850.jpg?ver=63700" group-title="AT| CANAL+ ONLINE UNTERHALTUNG ᴿᴬᵂ",PLAY+: PULS 4 ᴿᴬᵂ
+http://cf.cdn-j1.me:80/822e05653bfb/d8b114bdda/1174151
+
+#EXTINF:-1 tvg-name="Das Erste HD" tvg-id="DasErste.de" group-title="Vollprogramm" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/daserstehd.png",Das Erste HD
+https://daserste-live.ard-mcdn.de/daserste/live/hls/de/master.m3u8
+
+#EXTINF:-1 tvg-name="ZDF HD" tvg-id="ZDF.de" group-title="Vollprogramm" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfhd.png",ZDF HD
+https://zdf-hls-15.akamaized.net/hls/live/2016498/de/veryhigh/master.m3u8
+
+#EXTINF:-1 tvg-name="3sat" tvg-id="3sat.de" group-title="Vollprogramm" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/3sat.png",3sat
+https://zdf-hls-18.akamaized.net/hls/live/2016501/dach/veryhigh/master.m3u8
+
+#EXTINF:-1 tvg-name="ARTE HD" tvg-id="ARTE.de" group-title="Vollprogramm" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/artehd.png",ARTE HD
+https://artesimulcast.akamaized.net/hls/live/2030993/artelive_de/master.m3u8
+
+#EXTINF:-1 tvg-name="DF1 HD" tvg-id="DF1.de" group-title="Spartenprogramm" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/df1.png",DF1 HD
+https://dbjwcot8t7nyd.cloudfront.net/out/v1/9d068a9428444b458324ad77b5a0a4b8/index.m3u8
+
+#EXTINF:-1 tvg-name="ARD-alpha" tvg-id="ARD-alpha.de" group-title="Spartenprogramm" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/ardalpha.png",ARD-alpha
+https://mcdn.br.de/br/fs/ard_alpha/hls/de/master.m3u8
+
+#EXTINF:-1 tvg-name="one HD" tvg-id="One.de" group-title="Spartenprogramm" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/onehd.png",one HD
+https://mcdn-one.ard.de/ardone/hls/master.m3u8
+
+#EXTINF:-1 tvg-name="ZDFneo HD" tvg-id="ZDFneo.de" group-title="Spartenprogramm" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfneohd.png",ZDFneo HD
+https://zdf-hls-16.akamaized.net/hls/live/2016499/de/veryhigh/master.m3u8
+
+#EXTINF:-1 tvg-name="ZDFinfo HD" tvg-id="ZDFinfo.de" group-title="Spartenprogramm" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/zdfinfohd.png",ZDFinfo HD
+https://zdf-hls-17.akamaized.net/hls/live/2016500/de/veryhigh/master.m3u8
+
+#EXTINF:-1 tvg-name="Welt der Wunder" tvg-id="WeltderWunder.de" group-title="Spartenprogramm" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/weltderwunder.png",Welt der Wunder
+https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
+
+#EXTINF:-1 tvg-name="phoenix HD" tvg-id="phoenix.de" group-title="Nachrichten" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/phoenix.png",phoenix
+https://zdf-hls-19.akamaized.net/hls/live/2016502/de/veryhigh/master.m3u8
+
+#EXTINF:-1 tvg-name="tagesschau24" tvg-id="tagesschau24.de" group-title="Nachrichten" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/tagesschau24.png",tagesschau24
+https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
+
+#EXTINF:-1 tvg-name="WELT" tvg-id="WELT.de" group-title="Nachrichten;Dokumentationen" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/welt.png",WELT
+https://welt.personalstream.tv/v1/master.m3u8
+
+#EXTINF:-1 tvg-name="euronews deutsch" tvg-id="euronews.com" group-title="Nachrichten" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/euronews.png",euronews deutsch
+https://rakuten-euronews-5-de.samsung.wurl.com/manifest/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Bild" tvg-id="BILD.de" group-title="Nachrichten;Dokumentationen" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/BildTV.png",Bild
+https://bild.personalstream.tv/v1/master.m3u8
+
+#EXTINF:-1 tvg-name="AutoBild" tvg-id="AUTOBILD.de" group-title="Sport" tvg-logo="https://raw.githubusercontent.com/jnk22/kodinerds-iptv/master/logos/tv/AutoBildTV.png",AUTO BILD TV
+https://auto-bild.personalstream.tv/v1/bildde/master.m3u8
+
+# --- MOVIES ---
+
+#EXTINF:-1 tvg-id="" tvg-name="4K-EN - John Wick  (2014)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8hYuPyVFht7ZwMtojOEWpNTq18T.jpg" group-title="EN - MOVIES ⁴ᴷ ³⁸⁴⁰ᴾ",4K-EN - John Wick  (2014)
+http://cf.cdn-j1.me:80/movie/822e05653bfb/d8b114bdda/344907.mkv
+#EXTINF:-1 tvg-id="" tvg-name="4K-EN - Jurassic Park  (1993)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Aa0jrpGLE5M1L2tcL4CRT3yIWCx.jpg" group-title="EN - MOVIES ⁴ᴷ ³⁸⁴⁰ᴾ",4K-EN - Jurassic Park  (1993)
+http://cf.cdn-j1.me:80/movie/822e05653bfb/d8b114bdda/344908.mkv
+#EXTINF:-1 tvg-id="" tvg-name="4K-EN - Jurassic World  (2015)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3F03UDlre1cRlL24oLw22Ug3pzQ.jpg" group-title="EN - MOVIES ⁴ᴷ ³⁸⁴⁰ᴾ",4K-EN - Jurassic World  (2015)
+http://cf.cdn-j1.me:80/movie/822e05653bfb/d8b114bdda/344909.mkv
+#EXTINF:-1 tvg-id="" tvg-name="4K-EN - Justice League  (2017)" tvg-logo="http://icon-tmdb.me/stalker_portal/screenshots/179/17819.jpg" group-title="EN - MOVIES ⁴ᴷ ³⁸⁴⁰ᴾ",4K-EN - Justice League  (2017)
+http://cf.cdn-j1.me:80/movie/822e05653bfb/d8b114bdda/344910.mkv
+#EXTINF:-1 tvg-id="" tvg-name="4K-EN - Man of Steel  (2013)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yY1SJARFZ3IgS7dGzJlFehIjQFV.jpg" group-title="EN - MOVIES ⁴ᴷ ³⁸⁴⁰ᴾ",4K-EN - Man of Steel  (2013)
+http://cf.cdn-j1.me:80/movie/822e05653bfb/d8b114bdda/344911.mkv
+
+# --- SERIEN: GAME OF THRONES ---
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S01 E01" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S01 E01
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50147.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S01 E02" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S01 E02
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50149.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S01 E03" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S01 E03
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50150.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S01 E04" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S01 E04
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50151.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S01 E05" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S01 E05
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50152.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S01 E06" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S01 E06
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50153.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S01 E07" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S01 E07
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50154.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S01 E08" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S01 E08
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50155.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S01 E09" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S01 E09
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50156.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S01 E10" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S01 E10
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50148.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S02 E01" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S02 E01
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50157.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S02 E02" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S02 E02
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50159.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S02 E03" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S02 E03
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50160.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S02 E04" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S02 E04
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50162.mp4
+
+#EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S02 E05" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S02 E05
+http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50164.mp4
