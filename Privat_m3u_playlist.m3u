@@ -111,12 +111,16 @@ https://auto-bild.personalstream.tv/v1/bildde/master.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="4K-EN - John Wick  (2014)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/8hYuPyVFht7ZwMtojOEWpNTq18T.jpg" group-title="EN - MOVIES ⁴ᴷ ³⁸⁴⁰ᴾ",4K-EN - John Wick  (2014)
 http://cf.cdn-j1.me:80/movie/822e05653bfb/d8b114bdda/344907.mkv
+
 #EXTINF:-1 tvg-id="" tvg-name="4K-EN - Jurassic Park  (1993)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/Aa0jrpGLE5M1L2tcL4CRT3yIWCx.jpg" group-title="EN - MOVIES ⁴ᴷ ³⁸⁴⁰ᴾ",4K-EN - Jurassic Park  (1993)
 http://cf.cdn-j1.me:80/movie/822e05653bfb/d8b114bdda/344908.mkv
+
 #EXTINF:-1 tvg-id="" tvg-name="4K-EN - Jurassic World  (2015)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/3F03UDlre1cRlL24oLw22Ug3pzQ.jpg" group-title="EN - MOVIES ⁴ᴷ ³⁸⁴⁰ᴾ",4K-EN - Jurassic World  (2015)
 http://cf.cdn-j1.me:80/movie/822e05653bfb/d8b114bdda/344909.mkv
+
 #EXTINF:-1 tvg-id="" tvg-name="4K-EN - Justice League  (2017)" tvg-logo="http://icon-tmdb.me/stalker_portal/screenshots/179/17819.jpg" group-title="EN - MOVIES ⁴ᴷ ³⁸⁴⁰ᴾ",4K-EN - Justice League  (2017)
 http://cf.cdn-j1.me:80/movie/822e05653bfb/d8b114bdda/344910.mkv
+
 #EXTINF:-1 tvg-id="" tvg-name="4K-EN - Man of Steel  (2013)" tvg-logo="https://image.tmdb.org/t/p/w600_and_h900_bestv2/yY1SJARFZ3IgS7dGzJlFehIjQFV.jpg" group-title="EN - MOVIES ⁴ᴷ ³⁸⁴⁰ᴾ",4K-EN - Man of Steel  (2013)
 http://cf.cdn-j1.me:80/movie/822e05653bfb/d8b114bdda/344911.mkv
 
@@ -165,4 +169,5 @@ http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50160.mp4
 http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50162.mp4
 
 #EXTINF:-1 tvg-id="" tvg-name="EN - Game of Thrones S02 E05" tvg-logo="http://cmc.best-ott.me:8080/images/series/hDd5Zd9VMOqBeHa2agbnHZ98WWr.jpg" group-title="ENGLISH SERIES",EN - Game of Thrones (2011) S02 E05
+
 http://cf.cdn-j1.me:80/series/822e05653bfb/d8b114bdda/50164.mp4
