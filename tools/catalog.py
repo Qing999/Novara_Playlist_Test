@@ -1,7 +1,7 @@
 """Demo catalogue: fictional channels, films and series.
 
-Every name here is invented. Video comes from Pexels (free licence, commercial
-use allowed, no attribution required). Change titles or search terms freely;
+Every name here is invented. Video comes from Pixabay or Pexels (free licences,
+commercial use allowed, no attribution required). Change titles or search terms freely;
 build_demo.py reads everything from this file.
 """
 

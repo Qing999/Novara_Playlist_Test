@@ -2,8 +2,8 @@
 
 Legale Demo-Inhalte für Aufnahmen, Store-Screenshots und Tests von Novara IPTV Player:
 18 fiktive Sender mit eigenen Logos, EPG, 12 Filme und 2 Serien mit eigenen Covern.
-Alle Namen sind erfunden. Videomaterial: Pexels (pexels.com/license, auch für
-Werbung erlaubt, keine Namensnennung nötig).
+Alle Namen sind erfunden. Videomaterial: Pixabay (pixabay.com/service/license-summary,
+auch für Werbung erlaubt, keine Namensnennung nötig).
 
 **Playlist für Novara:**
 
@@ -26,9 +26,10 @@ Der EPG steht im Kopf der Playlist (`url-tvg`), alternativ:
 
 ## Videos erzeugen (einmalig)
 
-1. Kostenlosen API-Key auf pexels.com/api holen.
+1. Kostenloses Konto auf pixabay.com anlegen, dann pixabay.com/api/docs öffnen.
+   Im Abschnitt „Parameters“ steht bei `key` dein API-Key (grün hinterlegt).
 2. Hier im Repository: **Settings → Secrets and variables → Actions → New repository secret**,
-   Name `PEXELS_API_KEY`, Wert = der Key.
+   Name `PIXABAY_API_KEY`, Wert = der Key.
 3. **Actions → Build demo media → Run workflow.**
    Lädt die Clips, rendert Videos, Logos und Cover, legt die Releases an und
    aktualisiert `demo/`. Dauer etwa 1–2 Stunden.
@@ -38,13 +39,13 @@ die Videos und Cover fehlen aber noch.
 
 ## Ändern
 
-Sendernamen, Gruppen, Filmtitel und die Pexels-Suchbegriffe stehen in
+Sendernamen, Gruppen, Filmtitel und die Suchbegriffe stehen in
 `tools/catalog.py`. Nach einer Änderung „Build demo media“ erneut starten.
 
 Lokal geht es auch ohne GitHub Actions, mit Python, Pillow und ffmpeg:
 
 ```
-python tools/build_demo.py fetch --key DEIN_KEY
+python tools/build_demo.py fetch --pixabay-key DEIN_KEY
 python tools/build_demo.py build --base http://DEINE-IP:8080 --out out
 python tools/serve.py --port 8080 --dir out
 ```

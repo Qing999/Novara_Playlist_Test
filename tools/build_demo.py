@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Build the Novara demo playlist.
 
-  python build_demo.py fetch --key YOUR_PEXELS_API_KEY
-      downloads stock clips from Pexels into raw/
+  python build_demo.py fetch --pixabay-key YOUR_PIXABAY_KEY   (or --key YOUR_PEXELS_KEY)
+      downloads stock clips into raw/
 
   python build_demo.py build --base http://YOUR-SERVER:8080
       normalises the clips, draws logos and posters, writes
@@ -80,28 +80,58 @@ def pexels_search(key, query, page=1):
     req = urllib.request.Request(f"https://api.pexels.com/videos/search?{q}",
                                  headers={"Authorization": key, "User-Agent": "novara-demo/1.0"})
     with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)["videos"]
+        videos = json.load(r)["videos"]
+    out = []
+    for v in videos:
+        files = [f for f in v["video_files"]
+                 if f.get("file_type") == "video/mp4" and f.get("width") and f["width"] >= 1280]
+        if not files:
+            continue
+        files.sort(key=lambda f: (abs(f["width"] - 1920), f["width"]))
+        out.append({"id": f"pexels-{v['id']}", "duration": v["duration"], "link": files[0]["link"],
+                    "author": v["user"]["name"], "page": v["url"]})
+    return out
 
 
-def best_file(video):
-    files = [f for f in video["video_files"]
-             if f.get("file_type") == "video/mp4" and f.get("width") and f["width"] >= 1280]
-    if not files:
-        return None
-    # prefer 1920 wide, otherwise the smallest one above 1280
-    files.sort(key=lambda f: (abs(f["width"] - 1920), f["width"]))
-    return files[0]
+def pixabay_search(key, query, page=1):
+    q = urllib.parse.urlencode({"key": key, "q": query[:100], "video_type": "film",
+                                "safesearch": "true", "per_page": 50, "page": page})
+    req = urllib.request.Request(f"https://pixabay.com/api/videos/?{q}",
+                                 headers={"User-Agent": "novara-demo/1.0"})
+    with urllib.request.urlopen(req, timeout=30) as r:
+        hits = json.load(r)["hits"]
+    out = []
+    for v in hits:
+        vids = v.get("videos", {})
+        pick = None
+        for size in ("large", "medium"):          # large is up to 1920/4K, medium 1280
+            f = vids.get(size) or {}
+            if f.get("url") and f.get("width", 0) >= 1280 and f.get("width", 0) >= f.get("height", 0):
+                if pick is None or abs(f["width"] - 1920) < abs(pick["width"] - 1920):
+                    pick = f
+        if not pick:
+            continue
+        out.append({"id": f"pixabay-{v['id']}", "duration": v["duration"], "link": pick["url"],
+                    "author": v.get("user", ""), "page": v.get("pageURL", "")})
+    return out
 
 
 def cmd_fetch(a):
     os.makedirs(RAW, exist_ok=True)
     manifest_path = os.path.join(RAW, "manifest.json")
     manifest = json.load(open(manifest_path)) if os.path.exists(manifest_path) else {}
-    used = {c["pexels_id"] for clips in manifest.values() for c in clips}
+    used = {c["pexels_id"] for k, clips in manifest.items() if not k.startswith("_") for c in clips}
+    if a.pixabay_key:
+        search, key, src = pixabay_search, a.pixabay_key, "Pixabay (pixabay.com/service/license-summary)"
+    elif a.key:
+        search, key, src = pexels_search, a.key, "Pexels (pexels.com/license)"
+    else:
+        sys.exit("Need --pixabay-key (or PIXABAY_API_KEY) or --key (or PEXELS_API_KEY).")
+    manifest.setdefault("_source", src)
     cache = {}
     for kind, jid, searches, seconds in jobs():
         have = manifest.get(jid, [])
-        for c in have:
+        for c in list(have):
             dest = os.path.join(RAW, c["file"])
             if not os.path.exists(dest) and c.get("link"):
                 print(f"  {jid}: re-downloading {c['pexels_id']}")
@@ -120,7 +150,7 @@ def cmd_fetch(a):
             ck = (query, page)
             if ck not in cache:
                 try:
-                    cache[ck] = pexels_search(a.key, query, page)
+                    cache[ck] = search(key, query, page)
                 except Exception as e:
                     print(f"  search failed for '{query}': {e}")
                     cache[ck] = []
@@ -129,20 +159,21 @@ def cmd_fetch(a):
                     break
                 if v["id"] in used or v["duration"] < 6:
                     continue
-                f = best_file(v)
-                if not f:
-                    continue
                 dest = os.path.join(RAW, f"{v['id']}.mp4")
                 if not os.path.exists(dest):
                     print(f"  {jid}: downloading {v['id']} ({v['duration']}s, '{query}')")
-                    req = urllib.request.Request(f["link"], headers={"User-Agent": "novara-demo/1.0"})
-                    with urllib.request.urlopen(req, timeout=120) as r, open(dest + ".part", "wb") as o:
-                        shutil.copyfileobj(r, o)
-                    os.replace(dest + ".part", dest)
+                    try:
+                        req = urllib.request.Request(v["link"], headers={"User-Agent": "novara-demo/1.0"})
+                        with urllib.request.urlopen(req, timeout=180) as r, open(dest + ".part", "wb") as o:
+                            shutil.copyfileobj(r, o)
+                        os.replace(dest + ".part", dest)
+                    except Exception as e:
+                        print(f"    failed: {e}")
+                        continue
                 used.add(v["id"])
-                have.append({"pexels_id": v["id"], "file": f"{v['id']}.mp4", "link": f["link"],
-                             "duration": v["duration"], "author": v["user"]["name"],
-                             "page": v["url"], "query": query})
+                have.append({"pexels_id": v["id"], "file": f"{v['id']}.mp4", "link": v["link"],
+                             "duration": v["duration"], "author": v["author"],
+                             "page": v["page"], "query": query})
                 total += v["duration"]
         manifest[jid] = have
         json.dump(manifest, open(manifest_path, "w"), indent=1)
@@ -497,8 +528,10 @@ def cmd_build(a):
 
     # who made the footage (not required by the Pexels licence, but good to keep)
     with open(os.path.join(OUT, "CREDITS.txt"), "w", encoding="utf-8") as f:
-        f.write("Stock footage: Pexels (pexels.com/license)\n\n")
+        f.write(f"Stock footage: {manifest.get('_source', 'Pexels (pexels.com/license)')}\n\n")
         for jid, clips in manifest.items():
+            if jid.startswith("_"):
+                continue
             for c in clips:
                 f.write(f"{jid}: {c['author']}  {c['page']}\n")
     shutil.rmtree(tmpdir, ignore_errors=True)
@@ -513,8 +546,9 @@ def cmd_epg(a):
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     sp = p.add_subparsers(dest="cmd", required=True)
-    f = sp.add_parser("fetch", help="download clips from Pexels")
-    f.add_argument("--key", default=os.environ.get("PEXELS_API_KEY"), required=not os.environ.get("PEXELS_API_KEY"))
+    f = sp.add_parser("fetch", help="download clips from Pixabay or Pexels")
+    f.add_argument("--pixabay-key", default=os.environ.get("PIXABAY_API_KEY"), help="Pixabay API key (preferred)")
+    f.add_argument("--key", default=os.environ.get("PEXELS_API_KEY"), help="Pexels API key")
     sp.add_parser("fake", help="make synthetic test clips (no download)")
     b = sp.add_parser("build", help="build videos, logos, posters, playlist and EPG")
     b.add_argument("--base", required=True, help="public base URL of the out/ folder, e.g. http://1.2.3.4:8080")

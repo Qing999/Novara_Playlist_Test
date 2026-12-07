@@ -1,8 +1,9 @@
-# Builds the whole demo: downloads stock clips from Pexels, renders the
+# Builds the whole demo: downloads stock clips (Pixabay or Pexels), renders the
 # channel / film / episode videos, logos, posters, playlist and EPG,
 # publishes the videos as releases (tags: live, movie, series) and commits
 # the playlist files to demo/.
-# Needs the repository secret PEXELS_API_KEY. Start it under Actions.
+# Needs the repository secret PIXABAY_API_KEY (or PEXELS_API_KEY).
+# Start it under Actions.
 name: Build demo media
 on:
   workflow_dispatch:
@@ -26,11 +27,12 @@ jobs:
           sudo apt-get update -q
           sudo apt-get install -y -q ffmpeg
           pip install pillow
-      - name: Download clips from Pexels
+      - name: Download stock clips
         env:
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
         run: |
-          test -n "$PEXELS_API_KEY" || { echo "Secret PEXELS_API_KEY is missing"; exit 1; }
+          test -n "$PIXABAY_API_KEY$PEXELS_API_KEY" || { echo "Add the secret PIXABAY_API_KEY under Settings > Secrets and variables > Actions"; exit 1; }
           python tools/build_demo.py fetch
       - name: Render videos, logos, posters, playlist, EPG
         env:
