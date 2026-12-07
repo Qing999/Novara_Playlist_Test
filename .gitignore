@@ -1,0 +1,9 @@
+# Clips and rendered videos are not committed; videos are published as releases
+tools/raw/*
+!tools/raw/manifest.json
+tools/tmp/
+tools/__pycache__/
+demo/live/
+demo/movie/
+demo/series/
+out/

@@ -1,0 +1,32 @@
+# Rewrites demo/epg.xml every night so "now" and "next" never run out.
+name: Refresh EPG
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: demo-media
+jobs:
+  epg:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Europe/Vienna
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build EPG
+        run: |
+          RAW_BASE="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/refs/heads/${GITHUB_REF_NAME}"
+          python tools/build_demo.py epg --base "$RAW_BASE/demo" --out demo/epg.xml
+      - name: Commit
+        run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add demo/epg.xml
+          git diff --cached --quiet || git commit -m "Refresh EPG"
+          git pull --rebase
+          git push
