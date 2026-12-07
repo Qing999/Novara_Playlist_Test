@@ -1,58 +1,58 @@
 #EXTM3U
 
 #EXTINF:-1 tvg-id="arena1.demo" tvg-name="Arena Sport 1 HD" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/arena1.png" group-title="Sport",Arena Sport 1 HD
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/arena1.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/arena1.m3u8
 
 #EXTINF:-1 tvg-id="arena2.demo" tvg-name="Arena Sport 2 HD" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/arena2.png" group-title="Sport",Arena Sport 2 HD
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/arena2.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/arena2.m3u8
 
 #EXTINF:-1 tvg-id="velocity.demo" tvg-name="Velocity" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/velocity.png" group-title="Sport",Velocity
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/velocity.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/velocity.m3u8
 
 #EXTINF:-1 tvg-id="summit.demo" tvg-name="Summit Outdoor" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/summit.png" group-title="Sport",Summit Outdoor
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/summit.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/summit.m3u8
 
 #EXTINF:-1 tvg-id="cinema1.demo" tvg-name="Cinema One" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/cinema1.png" group-title="Movies",Cinema One
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/cinema1.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/cinema1.m3u8
 
 #EXTINF:-1 tvg-id="nightfall.demo" tvg-name="Nightfall" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/nightfall.png" group-title="Movies",Nightfall
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/nightfall.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/nightfall.m3u8
 
 #EXTINF:-1 tvg-id="laughline.demo" tvg-name="Laughline" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/laughline.png" group-title="Entertainment",Laughline
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/laughline.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/laughline.m3u8
 
 #EXTINF:-1 tvg-id="wildlands.demo" tvg-name="Wildlands" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/wildlands.png" group-title="Documentary",Wildlands
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/wildlands.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/wildlands.m3u8
 
 #EXTINF:-1 tvg-id="deepblue.demo" tvg-name="Deep Blue" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/deepblue.png" group-title="Documentary",Deep Blue
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/deepblue.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/deepblue.m3u8
 
 #EXTINF:-1 tvg-id="nordlicht.demo" tvg-name="Nordlicht" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/nordlicht.png" group-title="Documentary",Nordlicht
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/nordlicht.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/nordlicht.m3u8
 
 #EXTINF:-1 tvg-id="skyline.demo" tvg-name="Skyline" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/skyline.png" group-title="Documentary",Skyline
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/skyline.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/skyline.m3u8
 
 #EXTINF:-1 tvg-id="newsdesk.demo" tvg-name="Newsdesk 24" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/newsdesk.png" group-title="News",Newsdesk 24
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/newsdesk.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/newsdesk.m3u8
 
 #EXTINF:-1 tvg-id="market.demo" tvg-name="Market Today" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/market.png" group-title="News",Market Today
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/market.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/market.m3u8
 
 #EXTINF:-1 tvg-id="kidszone.demo" tvg-name="Kids Zone" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/kidszone.png" group-title="Kids",Kids Zone
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/kidszone.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/kidszone.m3u8
 
 #EXTINF:-1 tvg-id="pulse.demo" tvg-name="Pulse" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/pulse.png" group-title="Music",Pulse
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/pulse.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/pulse.m3u8
 
 #EXTINF:-1 tvg-id="taste.demo" tvg-name="Taste" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/taste.png" group-title="Lifestyle",Taste
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/taste.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/taste.m3u8
 
 #EXTINF:-1 tvg-id="wanderlust.demo" tvg-name="Wanderlust" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/wanderlust.png" group-title="Lifestyle",Wanderlust
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/wanderlust.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/wanderlust.m3u8
 
 #EXTINF:-1 tvg-id="fitlife.demo" tvg-name="FitLife" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/logos/fitlife.png" group-title="Lifestyle",FitLife
-https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/fitlife.mp4
+https://github.com/Qing999/Novara_Playlist_Test/releases/download/live/fitlife.m3u8
 
 #EXTINF:-1 tvg-id="" tvg-name="Northbound (2025)" tvg-logo="https://raw.githubusercontent.com/Qing999/Novara_Playlist_Test/refs/heads/main/demo/posters/northbound.jpg" group-title="Movies | New",Northbound (2025)
 https://github.com/Qing999/Novara_Playlist_Test/releases/download/movie/northbound.mp4
