@@ -508,25 +508,7 @@ def cmd_build(a):
         poster(fr, title, year, genre, tag, seed=100 + i, bottom=f"SEASON 1  ·  ALL EPISODES {year}").save(os.path.join(OUT, "posters", f"{s}.jpg"), quality=90)
 
     print("Playlist ...")
-    m = [f'#EXTM3U url-tvg="{base}/epg.xml" x-tvg-url="{base}/epg.xml"', ""]
-    for cid, name, group, _, _ in C.CHANNELS:
-        m.append(f'#EXTINF:-1 tvg-id="{cid}.demo" tvg-name="{name}" tvg-logo="{base}/logos/{cid}.png" '
-                 f'group-title="{group}",{name}')
-        m.append(f"{vbase}/live/{cid}.mp4")
-    m.append("")
-    for title, year, genre, group, _, _ in C.MOVIES:
-        s = slug(title)
-        m.append(f'#EXTINF:-1 tvg-id="" tvg-name="{title} ({year})" tvg-logo="{base}/posters/{s}.jpg" '
-                 f'group-title="{group}",{title} ({year})')
-        m.append(f"{vbase}/movie/{s}.mp4")
-    m.append("")
-    for title, year, genre, group, eps in C.SERIES:
-        s = slug(title)
-        for se, e, _ in eps:
-            m.append(f'#EXTINF:-1 tvg-id="" tvg-name="{title} S{se:02d} E{e:02d}" tvg-logo="{base}/posters/{s}.jpg" '
-                     f'group-title="{group}",{title} ({year}) S{se:02d} E{e:02d}')
-            m.append(f"{vbase}/series/{s}-s{se:02d}e{e:02d}.mp4")
-    open(os.path.join(OUT, "demo.m3u"), "w", encoding="utf-8").write("\n".join(m) + "\n")
+    write_m3u(base, vbase, os.path.join(OUT, "demo.m3u"))
     open(os.path.join(OUT, "epg.xml"), "w", encoding="utf-8").write(xmltv(base))
 
     # who made the footage (not required by the Pexels licence, but good to keep)
@@ -539,6 +521,37 @@ def cmd_build(a):
                 f.write(f"{jid}: {c['author']}  {c['page']}\n")
     shutil.rmtree(tmpdir, ignore_errors=True)
     print(f"\nReady: {OUT}\nPlaylist URL: {base}/demo.m3u")
+
+
+def write_m3u(base, vbase, path):
+    """Same layout as the playlists Novara already reads: a bare #EXTM3U line,
+    a blank line after every entry, CRLF line endings."""
+    m = ["#EXTM3U", ""]
+    for cid, name, group, _, _ in C.CHANNELS:
+        m.append(f'#EXTINF:-1 tvg-id="{cid}.demo" tvg-name="{name}" tvg-logo="{base}/logos/{cid}.png" '
+                 f'group-title="{group}",{name}')
+        m.append(f"{vbase}/live/{cid}.mp4")
+        m.append("")
+    for title, year, genre, group, _, _ in C.MOVIES:
+        s = slug(title)
+        m.append(f'#EXTINF:-1 tvg-id="" tvg-name="{title} ({year})" tvg-logo="{base}/posters/{s}.jpg" '
+                 f'group-title="{group}",{title} ({year})')
+        m.append(f"{vbase}/movie/{s}.mp4")
+        m.append("")
+    for title, year, genre, group, eps in C.SERIES:
+        s = slug(title)
+        for se, e, _ in eps:
+            m.append(f'#EXTINF:-1 tvg-id="" tvg-name="{title} ({year}) S{se:02d} E{e:02d}" '
+                     f'tvg-logo="{base}/posters/{s}.jpg" group-title="{group}",{title} ({year}) S{se:02d} E{e:02d}')
+            m.append(f"{vbase}/series/{s}-s{se:02d}e{e:02d}.mp4")
+            m.append("")
+    with open(path, "w", encoding="utf-8", newline="") as f:
+        f.write("\r\n".join(m))
+
+
+def cmd_m3u(a):
+    write_m3u(a.base.rstrip("/"), (a.video_base or a.base).rstrip("/"), a.out)
+    print("wrote", a.out)
 
 
 def cmd_epg(a):
@@ -558,11 +571,15 @@ def main():
     b.add_argument("--video-base", help="base URL for live/ movie/ series/ if videos live elsewhere "
                    "(GitHub: https://github.com/USER/REPO/releases/download)")
     b.add_argument("--out", default=OUT, help="output folder (default: out/)")
+    mm = sp.add_parser("m3u", help="rewrite only demo.m3u")
+    mm.add_argument("--base", required=True)
+    mm.add_argument("--video-base")
+    mm.add_argument("--out", default=os.path.join(OUT, "demo.m3u"))
     e = sp.add_parser("epg", help="rewrite only epg.xml (for a daily refresh)")
     e.add_argument("--base", required=True, help="base URL where logos/ is served")
     e.add_argument("--out", default=os.path.join(OUT, "epg.xml"), help="file to write")
     a = p.parse_args()
-    {"fetch": cmd_fetch, "fake": cmd_fake, "build": cmd_build, "epg": cmd_epg}[a.cmd](a)
+    {"fetch": cmd_fetch, "fake": cmd_fake, "build": cmd_build, "epg": cmd_epg, "m3u": cmd_m3u}[a.cmd](a)
 
 
 if __name__ == "__main__":
