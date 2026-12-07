@@ -1,0 +1,48 @@
+# Converts the live channel MP4s already published in the "live" release
+# into HLS (.m3u8 + .ts segments), uploads them to the same release and
+# points demo/demo.m3u at the .m3u8 files. Takes a few minutes; no re-encode.
+name: Live channels to HLS
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: demo-media
+jobs:
+  hls:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install ffmpeg
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg
+      - name: Download live MP4s
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p work/live
+          gh release download live --pattern "*.mp4" --dir work/live
+          ls work/live | wc -l
+      - name: Make HLS
+        run: |
+          VB="https://github.com/${GITHUB_REPOSITORY}/releases/download"
+          python tools/build_demo.py hls --dir work/live --video-base "$VB"
+      - name: Upload playlists and segments
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release upload live work/live/*.m3u8 --clobber
+          gh release upload live work/live/*.ts --clobber
+      - name: Point demo.m3u at the HLS streams
+        run: |
+          RAW="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/refs/heads/${GITHUB_REF_NAME}/demo"
+          VB="https://github.com/${GITHUB_REPOSITORY}/releases/download"
+          python tools/build_demo.py m3u --base "$RAW" --video-base "$VB" --out demo/demo.m3u
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add demo/demo.m3u
+          git diff --cached --quiet || git commit -m "Live channels as HLS"
+          git pull --rebase
+          git push

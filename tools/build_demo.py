@@ -232,6 +232,28 @@ def make_video(clips, seconds, dest):
     os.replace(tmp, dest)
 
 
+def make_hls(mp4, name, outdir, url_base):
+    """Cut a finished MP4 into an HLS playlist + 6 s segments (no re-encode).
+    Segment URLs are absolute, so they also work behind redirects."""
+    playlist = os.path.join(outdir, f"{name}.m3u8")
+    run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-c", "copy", "-f", "hls",
+         "-hls_time", "6", "-hls_playlist_type", "vod", "-hls_flags", "independent_segments",
+         "-hls_segment_filename", os.path.join(outdir, f"{name}_%03d.ts"),
+         "-hls_base_url", f"{url_base}/", playlist])
+    return playlist
+
+
+def cmd_hls(a):
+    """Make HLS versions of the live channel MP4s in --dir."""
+    vbase = a.video_base.rstrip("/")
+    for cid, *_ in C.CHANNELS:
+        mp4 = os.path.join(a.dir, f"{cid}.mp4")
+        if not os.path.exists(mp4):
+            sys.exit(f"missing {mp4}")
+        make_hls(mp4, cid, a.dir, f"{vbase}/live")
+        print("hls", cid)
+
+
 def frame_at(video, t, dest):
     run(["ffmpeg", "-v", "error", "-y", "-ss", str(t), "-i", video, "-frames:v", "1", dest])
     return Image.open(dest).convert("RGB")
@@ -491,6 +513,10 @@ def cmd_build(a):
         print(f"  {kind}/{jid}.mp4")
         make_video(manifest[jid], seconds, os.path.join(OUT, kind, f"{jid}.mp4"))
 
+    print("HLS for live channels ...")
+    for cid, *_ in C.CHANNELS:
+        make_hls(os.path.join(OUT, "live", f"{cid}.mp4"), cid, os.path.join(OUT, "live"), f"{vbase}/live")
+
     print("Logos ...")
     for cid, name, group, _, (style, bg, fg, acc) in C.CHANNELS:
         logo(cid, name, style, bg, fg, acc).save(os.path.join(OUT, "logos", f"{cid}.png"))
@@ -530,7 +556,7 @@ def write_m3u(base, vbase, path):
     for cid, name, group, _, _ in C.CHANNELS:
         m.append(f'#EXTINF:-1 tvg-id="{cid}.demo" tvg-name="{name}" tvg-logo="{base}/logos/{cid}.png" '
                  f'group-title="{group}",{name}')
-        m.append(f"{vbase}/live/{cid}.mp4")
+        m.append(f"{vbase}/live/{cid}.m3u8")
         m.append("")
     for title, year, genre, group, _, _ in C.MOVIES:
         s = slug(title)
@@ -571,6 +597,9 @@ def main():
     b.add_argument("--video-base", help="base URL for live/ movie/ series/ if videos live elsewhere "
                    "(GitHub: https://github.com/USER/REPO/releases/download)")
     b.add_argument("--out", default=OUT, help="output folder (default: out/)")
+    h = sp.add_parser("hls", help="make HLS (.m3u8 + .ts) from live channel MP4s")
+    h.add_argument("--dir", required=True, help="folder with the live MP4s")
+    h.add_argument("--video-base", required=True)
     mm = sp.add_parser("m3u", help="rewrite only demo.m3u")
     mm.add_argument("--base", required=True)
     mm.add_argument("--video-base")
@@ -579,7 +608,7 @@ def main():
     e.add_argument("--base", required=True, help="base URL where logos/ is served")
     e.add_argument("--out", default=os.path.join(OUT, "epg.xml"), help="file to write")
     a = p.parse_args()
-    {"fetch": cmd_fetch, "fake": cmd_fake, "build": cmd_build, "epg": cmd_epg, "m3u": cmd_m3u}[a.cmd](a)
+    {"fetch": cmd_fetch, "fake": cmd_fake, "build": cmd_build, "epg": cmd_epg, "m3u": cmd_m3u, "hls": cmd_hls}[a.cmd](a)
 
 
 if __name__ == "__main__":
