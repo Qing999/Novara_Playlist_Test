@@ -233,12 +233,13 @@ def make_video(clips, seconds, dest):
 
 
 def make_hls(mp4, name, outdir, url_base):
-    """Cut a finished MP4 into an HLS playlist + 6 s segments (no re-encode).
-    Segment URLs are absolute, so they also work behind redirects."""
+    """Cut a finished MP4 into an HLS playlist with 6 s segments (no re-encode).
+    All segments live in one .ts file addressed by byte ranges, so a channel
+    is two files. Segment URLs are absolute, so redirects do not break them."""
     playlist = os.path.join(outdir, f"{name}.m3u8")
     run(["ffmpeg", "-v", "error", "-y", "-i", mp4, "-c", "copy", "-f", "hls",
-         "-hls_time", "6", "-hls_playlist_type", "vod", "-hls_flags", "independent_segments",
-         "-hls_segment_filename", os.path.join(outdir, f"{name}_%03d.ts"),
+         "-hls_time", "6", "-hls_playlist_type", "vod", "-hls_flags", "single_file+independent_segments",
+         "-hls_segment_filename", os.path.join(outdir, f"{name}.ts"),
          "-hls_base_url", f"{url_base}/", playlist])
     return playlist
 

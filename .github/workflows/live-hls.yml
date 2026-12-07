@@ -33,8 +33,11 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release upload live work/live/*.m3u8 --clobber
-          gh release upload live work/live/*.ts --clobber
+          # one file at a time: parallel uploads hit GitHub's secondary rate limit
+          for f in work/live/*.m3u8 work/live/*.ts; do
+            for try in 1 2 3; do gh release upload live "$f" --clobber && break; sleep 30; done
+            sleep 1
+          done
       - name: Point demo.m3u at the HLS streams
         run: |
           RAW="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/refs/heads/${GITHUB_REF_NAME}/demo"
