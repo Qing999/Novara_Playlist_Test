@@ -1,16 +1,18 @@
 Stock footage: Pixabay (pixabay.com/service/license-summary)
 
-arena1: Boal  https://pixabay.com/videos/id-122965/
-arena1: Valentin_Aleksandrov  https://pixabay.com/videos/id-239964/
-arena1: Boal  https://pixabay.com/videos/id-122966/
-arena1: ferdster  https://pixabay.com/videos/id-34604/
-arena1: ThomaLutfpv  https://pixabay.com/videos/id-208387/
-arena1: Matthias_Groeneveld  https://pixabay.com/videos/id-202749/
+arena1: u_oyqnmcyp8n  https://pixabay.com/videos/id-223067/
+arena1: adege  https://pixabay.com/videos/id-15734/
+arena1: rcp24  https://pixabay.com/videos/id-351850/
+arena1: rcp24  https://pixabay.com/videos/id-351849/
+arena1: rcp24  https://pixabay.com/videos/id-351851/
+arena1: rcp24  https://pixabay.com/videos/id-351847/
+arena1: rcp24  https://pixabay.com/videos/id-351846/
 arena2: Positive_Images  https://pixabay.com/videos/id-8880/
 arena2: Natures_Embrace  https://pixabay.com/videos/id-202104/
-arena2: lumosajans  https://pixabay.com/videos/id-115663/
 arena2: MarandaP  https://pixabay.com/videos/id-26352/
 arena2: Engin_Akyurt  https://pixabay.com/videos/id-259095/
+arena2: mistrzmatik  https://pixabay.com/videos/id-230749/
+arena2: Engin_Akyurt  https://pixabay.com/videos/id-323232/
 velocity: aerofotografialincoln  https://pixabay.com/videos/id-291595/
 velocity: Vimeo-Free-Videos  https://pixabay.com/videos/id-1295/
 velocity: D-GM  https://pixabay.com/videos/id-192357/
@@ -87,7 +89,8 @@ pulse: Ansh2108  https://pixabay.com/videos/id-236098/
 pulse: Engin_Akyurt  https://pixabay.com/videos/id-123072/
 taste: XiaosKitchen  https://pixabay.com/videos/id-11606/
 taste: ListosParaRodar  https://pixabay.com/videos/id-197205/
-taste: conolan  https://pixabay.com/videos/id-29887/
+taste: iha31  https://pixabay.com/videos/id-30706/
+taste: XiaosKitchen  https://pixabay.com/videos/id-11657/
 wanderlust: TonyDias7  https://pixabay.com/videos/id-318654/
 wanderlust: Anewlifetraveling  https://pixabay.com/videos/id-186115/
 wanderlust: TonyDias7  https://pixabay.com/videos/id-314643/
