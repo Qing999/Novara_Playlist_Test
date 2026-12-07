@@ -120,7 +120,10 @@ def cmd_fetch(a):
     os.makedirs(RAW, exist_ok=True)
     manifest_path = os.path.join(RAW, "manifest.json")
     manifest = json.load(open(manifest_path)) if os.path.exists(manifest_path) else {}
-    used = {c["pexels_id"] for k, clips in manifest.items() if not k.startswith("_") for c in clips}
+    excluded = set(getattr(C, "EXCLUDE", ()))
+    for k in [k for k in manifest if not k.startswith("_")]:
+        manifest[k] = [c for c in manifest[k] if c["pexels_id"] not in excluded]
+    used = {c["pexels_id"] for k, clips in manifest.items() if not k.startswith("_") for c in clips} | excluded
     if a.pixabay_key:
         search, key, src = pixabay_search, a.pixabay_key, "Pixabay (pixabay.com/service/license-summary)"
     elif a.key:

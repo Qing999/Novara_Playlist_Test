@@ -1,61 +1,6 @@
 {
  "_source": "Pixabay (pixabay.com/service/license-summary)",
- "arena1": [
-  {
-   "pexels_id": "pixabay-122965",
-   "file": "pixabay-122965.mp4",
-   "link": "https://cdn.pixabay.com/video/2022/07/03/122965-726547934_medium.mp4",
-   "duration": 11,
-   "author": "Boal",
-   "page": "https://pixabay.com/videos/id-122965/",
-   "query": "soccer match stadium"
-  },
-  {
-   "pexels_id": "pixabay-239964",
-   "file": "pixabay-239964.mp4",
-   "link": "https://cdn.pixabay.com/video/2024/11/05/239964_medium.mp4",
-   "duration": 12,
-   "author": "Valentin_Aleksandrov",
-   "page": "https://pixabay.com/videos/id-239964/",
-   "query": "soccer match stadium"
-  },
-  {
-   "pexels_id": "pixabay-122966",
-   "file": "pixabay-122966.mp4",
-   "link": "https://cdn.pixabay.com/video/2022/07/03/122966-726547935_medium.mp4",
-   "duration": 13,
-   "author": "Boal",
-   "page": "https://pixabay.com/videos/id-122966/",
-   "query": "soccer match stadium"
-  },
-  {
-   "pexels_id": "pixabay-34604",
-   "file": "pixabay-34604.mp4",
-   "link": "https://cdn.pixabay.com/video/2020/03/30/34604-403408041_large.mp4",
-   "duration": 22,
-   "author": "ferdster",
-   "page": "https://pixabay.com/videos/id-34604/",
-   "query": "soccer match stadium"
-  },
-  {
-   "pexels_id": "pixabay-208387",
-   "file": "pixabay-208387.mp4",
-   "link": "https://cdn.pixabay.com/video/2024/04/17/208387_medium.mp4",
-   "duration": 25,
-   "author": "ThomaLutfpv",
-   "page": "https://pixabay.com/videos/id-208387/",
-   "query": "soccer match stadium"
-  },
-  {
-   "pexels_id": "pixabay-202749",
-   "file": "pixabay-202749.mp4",
-   "link": "https://cdn.pixabay.com/video/2024/03/03/202749-918944227_medium.mp4",
-   "duration": 30,
-   "author": "Matthias_Groeneveld",
-   "page": "https://pixabay.com/videos/id-202749/",
-   "query": "soccer match stadium"
-  }
- ],
+ "arena1": [],
  "arena2": [
   {
    "pexels_id": "pixabay-8880",
@@ -73,15 +18,6 @@
    "duration": 14,
    "author": "Natures_Embrace",
    "page": "https://pixabay.com/videos/id-202104/",
-   "query": "basketball game"
-  },
-  {
-   "pexels_id": "pixabay-115663",
-   "file": "pixabay-115663.mp4",
-   "link": "https://cdn.pixabay.com/video/2022/05/01/115663-705567652_medium.mp4",
-   "duration": 15,
-   "author": "lumosajans",
-   "page": "https://pixabay.com/videos/id-115663/",
    "query": "basketball game"
   },
   {
@@ -812,15 +748,6 @@
    "duration": 19,
    "author": "ListosParaRodar",
    "page": "https://pixabay.com/videos/id-197205/",
-   "query": "cooking chef kitchen"
-  },
-  {
-   "pexels_id": "pixabay-29887",
-   "file": "pixabay-29887.mp4",
-   "link": "https://cdn.pixabay.com/video/2019/12/06/29887-378294357_large.mp4",
-   "duration": 61,
-   "author": "conolan",
-   "page": "https://pixabay.com/videos/id-29887/",
    "query": "cooking chef kitchen"
   }
  ],

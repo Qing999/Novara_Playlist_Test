@@ -12,7 +12,7 @@ build_demo.py reads everything from this file.
 # --------------------------------------------------------------------------
 CHANNELS = [
     # id,            name,                group,            searches,                                             logo
-    ("arena1",      "Arena Sport 1 HD",   "Sport",          ["soccer match stadium", "football players game"],    ("badge", "#0E7C3A", "#FFFFFF", "#B6F36B")),
+    ("arena1",      "Arena Sport 1 HD",   "Sport",          ["soccer players match", "soccer game stadium crowd", "football match players"],    ("badge", "#0E7C3A", "#FFFFFF", "#B6F36B")),
     ("arena2",      "Arena Sport 2 HD",   "Sport",          ["basketball game", "tennis match"],                 ("badge", "#0E7C3A", "#FFFFFF", "#B6F36B")),
     ("velocity",    "Velocity",           "Sport",          ["motorsport race track", "cycling race"],           ("slant", "#E63B2E", "#FFFFFF", "#111111")),
     ("summit",      "Summit Outdoor",     "Sport",          ["surfing waves", "skiing mountain", "climbing"],    ("peak", "#1F4E79", "#FFFFFF", "#7FC8F8")),
@@ -59,6 +59,16 @@ SERIES = [
     ("Wild Frontiers", 2026, "adventure", "Series | Documentary",
      [(1, e, ["wildlife documentary", "desert landscape", "rainforest"]) for e in range(1, 5)]),
 ]
+
+# Clips that were checked and rejected (brand logos, wrong subject).
+# fetch drops them from the manifest and never picks them again.
+EXCLUDE = {
+    "pixabay-115663",   # arena2: arcade basketball machine with printed brand
+    "pixabay-29887",    # taste: tablet showing a real recipe website
+    # arena1: no actual match play, replaced by new searches
+    "pixabay-122965", "pixabay-239964", "pixabay-122966",
+    "pixabay-34604", "pixabay-208387", "pixabay-202749",
+}
 
 # EPG programme titles per channel group
 EPG_TITLES = {
